@@ -17,6 +17,16 @@ If you already have a good HTML slide template, this works especially well: tell
 
 For teams already using AI agents, Deck Manager can be the publish target in an automated loop: generate deck HTML, push it to your site, grab the share URL and password, and send it to the client without a manual formatting pass.
 
+## Screenshots
+
+| Landing page | Admin sign-in |
+| --- | --- |
+| ![Landing page](docs/screenshots/landing-page.png) | ![Admin sign-in](docs/screenshots/login-page.png) |
+
+| Admin editor and saved preview | Shared deck view |
+| --- | --- |
+| ![Admin editor with saved deck preview](docs/screenshots/admin-preview.png) | ![Shared deck view](docs/screenshots/share-view.png) |
+
 ## Features
 
 - 🔐 Owner login via Google OAuth and/or shared password
